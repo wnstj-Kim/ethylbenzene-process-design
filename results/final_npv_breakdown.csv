@@ -1,0 +1,20 @@
+item,value,unit,note
+TPEC,16.66,MUSD,Sum of per-equipment medians of 6 cost correlations (CEPCI 797.9 / 2023)
+FCI,80.47,MUSD,TPEC x 4.83 (Peters & Timmerhaus fluid processing; includes land)
+Land,1.00,MUSD,0.06 x TPEC; not depreciated; recovered in year 30
+Working capital,4.02,MUSD,5% of FCI; recovered in year 30
+Initial catalyst,4.65,MUSD,Reactor volume x 640.7 kg/m3 x 26.57 USD/kg; replaced every 4 years
+TCI,89.14,MUSD,FCI + WC + catalyst
+Revenue,554.41,MUSD/yr,EB 539.40 + DEB 15.01
+Raw materials,457.52,MUSD/yr,Benzene + ethylene
+Net utilities,9.04,MUSD/yr,Fuel + steam + CW + chilled water + power - steam credit (90% of purchase price)
+Fixed costs,14.23,MUSD/yr,Turton Table 8.2 (labor 14 operators x 80030 USD + FCI-proportional items)
+General expenses,112.78,MUSD/yr,Royalty 3% + selling/distribution 11% + R&D 5% of COM
+COM,593.57,MUSD/yr,(raw + utilities + fixed) / (1 - 0.19)
+GOM,87.85,MUSD/yr,Revenue - raw materials - utilities (Task B definition)
+Operating profit (EBITDA),-39.16,MUSD/yr,Revenue - COM
+NPV (i=10%; 30 yr),-467.36,MUSD,Objective function; IRR undefined (no sign change in cash flow)
+NPV without general expenses (reference),464.06,MUSD,IRR 67.9%; not used in the main report
+Break-even EB price (operating profit = 0),0.998,USD/kg,Other prices fixed
+Break-even EB price (NPV = 0),1.0175,USD/kg,Other prices fixed
+Delta NPV F1 -> Final,1709.54,MUSD,Sum of design improvements I1-I8

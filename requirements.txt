@@ -1,0 +1,5 @@
+numpy
+pandas
+openpyxl
+matplotlib
+# ecoana  (ECO-ANA 장치비 상관식 패키지 — 수업 제공, 이 저장소에 미포함)

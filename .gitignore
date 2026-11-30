@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+~$*.xlsx
+cases/
+*.bak
+.DS_Store
