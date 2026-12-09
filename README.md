@@ -86,6 +86,7 @@ NPV · ΔNPV 분해 · 민감도
 ```bash
 pip install -r requirements.txt
 cd src
+pip install -r requirements.txt
 python eb_tea.py --template 입력양식.xlsx                    # 빈 입력 양식
 python bkp_to_input.py final.bkp 입력양식.xlsx 입력_final.xlsx  # Aspen 결과로 채우기
 python eb_tea.py 입력_final.xlsx 결과_final.xlsx              # 경제성 계산 (결과 13개 시트)
