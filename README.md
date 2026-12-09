@@ -84,7 +84,6 @@ NPV · ΔNPV 분해 · 민감도
 ## 실행
 
 ```bash
-pip install -r requirements.txt
 cd src
 pip install -r requirements.txt
 python eb_tea.py --template 입력양식.xlsx                    # 빈 입력 양식
